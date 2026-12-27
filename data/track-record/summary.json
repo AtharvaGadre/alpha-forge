@@ -1,24 +1,24 @@
 {
  "schema": "astraeus-track-record-v1",
  "startDate": "2026-11-16",
- "latestSnapshot": "2026-12-26",
- "snapshots": 37,
- "regionsLatest": 24,
+ "latestSnapshot": "2026-12-27",
+ "snapshots": 38,
+ "regionsLatest": 23,
  "ledger": {
-  "head": "7d9a4d6bf1e1ff873a171693b3c11104071fd9002642a41db333fcfb4790a54c",
-  "length": 37,
+  "head": "27c254c6adc99e1843374f89d7edd2f1c24404a5b061c2f0830837f1ba1e47c5",
+  "length": 38,
   "ok": true,
   "problems": []
  },
  "cases": {
-  "total": 16632,
+  "total": 17115,
   "scored": 12510,
-  "pending": 4122
+  "pending": 4605
  },
  "nextScoresExpected": "2026-12-27",
  "methodVersions": {
   "astraeus-v2": 12,
-  "astraeus-v3.1": 780
+  "astraeus-v3.1": 803
  },
  "cells": [
   {
